@@ -143,3 +143,6 @@ Gerado do `catalogo.csv`. Todo jogo que usar um destes modelos põe a linha na t
 - **Walls of Constantinople (Muralhas de Teodósio)**: "Walls of Constantinople" (https://sketchfab.com/3d-models/walls-of-constantinople-46cbb6f135b54e54a3e53dead726804f) by tijmen_h is licensed under CC BY 4.0 (modified)
 - **Non-existent monastery of St. Modestos + Cracked Gray Rock Stack (mosteiros de Meteora)**: "Non-existent monastery of St. Modestos" (https://sketchfab.com/3d-models/non-existent-monastery-of-st-modestos-b755f993d6d84a9487e65f0401d1963b) by MeteoraProject is licensed under CC BY 4.0 (modified)
 - **Horse basemesh (corpo de cavalo)**: "Horse basemesh" (https://sketchfab.com/3d-models/horse-basemesh-0ef074acfc834c769a6ec37d6a4be1b9) by Sid Ahearne is licensed under CC BY 4.0 (modified)
+- **Female Lion (corpo de leoa)**: "Female Lion" (https://sketchfab.com/3d-models/female-lion-fbc6ee40519b4396985700b4f1cce62c) by Chenchanchong is licensed under CC BY 4.0 (modified)
+- **Canine Model (corpo de cão)**: "Canine Model" (https://sketchfab.com/3d-models/canine-model-5e9bd77e509c4b58aebab6385feae68c) by Lova Dahn is licensed under CC BY 4.0 (modified)
+- **Bull Head Sculpt (cabeça de touro)**: "Bull Head Sculpt" (https://sketchfab.com/3d-models/bull-head-sculpt-7e90085a20a74f819ad8b94a9ef39631) by FushiNoRyuu is licensed under CC BY 4.0 (modified)
